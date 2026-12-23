@@ -1,0 +1,80 @@
+
+<!doctype html>
+<html lang="pt">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ESS - Selo de Excelência em Atendimento | Certificação de Qualidade</title>
+    <meta name="description" content="ESS - Sistema pioneiro de certificação da qualidade do atendimento no Brasil. Avaliação científica de empresas, profissionais e órgãos públicos através de pesquisas com consumidores reais." />
+    <meta name="keywords" content="ESS, Selo de Excelência, Atendimento, Certificação, Qualidade, Pesquisa, Avaliação, Premiação" />
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="ESS - Selo de Excelência em Atendimento" />
+    <meta property="og:description" content="Sistema pioneiro de certificação da qualidade do atendimento no Brasil" />
+    <meta property="og:url" content="https://seloess.org" />
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:title" content="ESS - Selo de Excelência em Atendimento" />
+    <meta property="twitter:description" content="Sistema pioneiro de certificação da qualidade do atendimento no Brasil" />
+    
+    <!-- Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-G4XBMVTM70"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-G4XBMVTM70');
+    </script>
+    
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Remix Icon -->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+          <script type="module" crossorigin src="/assets/index-Lh-RZMYu.js"></script>
+          <link rel="stylesheet" crossorigin href="/assets/index-B_ovj8wA.css">
+        </head>
+  <body>
+    <div id="root"></div>
+    
+    <script>
+      // Sistema de tradução dinâmica do widget
+      function updateWidgetLanguage() {
+        const currentLang = localStorage.getItem('i18nextLng') || 'pt';
+        const widget = document.querySelector('script[src*="readdy.ai/api/public/assistant/widget"]');
+        
+        if (widget) {
+          if (currentLang === 'pt') {
+            widget.setAttribute('main-label', 'Fale Conosco - ESS');
+            widget.setAttribute('start-button-text', 'Iniciar');
+            widget.setAttribute('end-button-text', 'Encerrar Chamada');
+            widget.setAttribute('empty-chat-message', 'Olá! Como posso ajudá-lo com informações sobre o ESS?');
+            widget.setAttribute('empty-voice-message', 'Clique em Iniciar para falar comigo sobre o ESS');
+          } else {
+            widget.setAttribute('main-label', 'Talk with Us - ESS');
+            widget.setAttribute('start-button-text', 'Start');
+            widget.setAttribute('end-button-text', 'End Call');
+            widget.setAttribute('empty-chat-message', 'Hello! How can I help you with information about ESS?');
+            widget.setAttribute('empty-voice-message', 'Click Start to talk to me about ESS');
+          }
+        }
+      }
+      
+      // Atualiza quando a página carrega
+      document.addEventListener('DOMContentLoaded', updateWidgetLanguage);
+      
+      // Atualiza quando o idioma muda
+      window.addEventListener('languageChange', updateWidgetLanguage);
+      
+      // Observa mudanças no localStorage
+      window.addEventListener('storage', function(e) {
+        if (e.key === 'i18nextLng') {
+          updateWidgetLanguage();
+        }
+      });
+    </script>
+  </body>
+</html>
